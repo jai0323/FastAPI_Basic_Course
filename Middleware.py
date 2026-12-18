@@ -2,15 +2,15 @@ from fastapi import FastAPI, Request
 import time
 app = FastAPI()
 
-# @app.middleware("http")
-# async def my_middleware(request: Request, call_next):
-#     print("Request Received")
+@app.middleware("http")
+async def my_middleware(request: Request, call_next):
+    print("Request Received")
 
-#     response = await call_next(request)
+    response = await call_next(request)
 
-#     print("Response Sent")
+    print("Response Sent")
 
-#     return response
+    return response
 
 @app.middleware("http")
 async def log_middleware(request: Request, call_next):
