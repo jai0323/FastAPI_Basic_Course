@@ -22,3 +22,9 @@ def home():
     return {
         "message":"CORS Enabled"
     }
+
+@app.post("/")
+def index():
+    return {
+        "message":"CORS Enabled"
+    }
